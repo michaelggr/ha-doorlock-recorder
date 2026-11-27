@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- 修复 HA 2026 中配置向导返回 500：`event_entities` 字段改用 `TextSelector`，避免裸 `[str]` schema 无法序列化。
+
 ## 1.0.0
 
 - 首个 HACS 版本。
