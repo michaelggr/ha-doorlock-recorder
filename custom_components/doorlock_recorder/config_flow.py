@@ -10,7 +10,9 @@ import voluptuous as vol
 from homeassistant import config_entries
 from homeassistant.core import callback
 from homeassistant.data_entry_flow import FlowResult
-from homeassistant.helpers.selector import NumberSelector, NumberSelectorConfig
+from homeassistant.helpers.selector import (
+    NumberSelector, NumberSelectorConfig, TextSelector, TextSelectorConfig,
+)
 
 from .const import (
     CONF_EVENT_ENTITIES, CONF_INTERVAL, CONF_LIMIT, CONF_LOCK_DID,
@@ -50,7 +52,8 @@ class DoorlockRecorderFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 vol.Required(CONF_INTERVAL, default=DEFAULT_INTERVAL): NumberSelector(
                     NumberSelectorConfig(min=1, max=720, mode="box")
                 ),
-                vol.Optional(CONF_EVENT_ENTITIES, default=DEFAULT_EVENT_ENTITIES): [str],
+                vol.Optional(CONF_EVENT_ENTITIES, default=DEFAULT_EVENT_ENTITIES):
+                    TextSelector(TextSelectorConfig(multiple=True)),
             }),
             errors=errors,
         )
