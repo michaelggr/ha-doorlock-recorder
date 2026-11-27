@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "大门锁云录像",
+        "description": "配置小米智能门锁云录像同步，复用已登录的 xiaomi_miot 凭证。门锁 DID 可在 xiaomi_miot 设备实体属性中查看，或从事件实体 ID event.xiaomi_cn_<DID>_... 中提取；事件触发实体留空则只按间隔定时同步。",
+        "data": {
+          "lock_did": "门锁 DID",
+          "lock_model": "门锁型号",
+          "limit": "每次检查的事件数",
+          "retain_days": "录像保留天数",
+          "interval_minutes": "同步间隔（分钟）",
+          "event_entities": "事件触发实体"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "该门锁已配置"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "录像同步选项",
+        "data": {
+          "limit": "每次检查的事件数",
+          "retain_days": "录像保留天数",
+          "interval_minutes": "同步间隔（分钟）"
+        }
+      }
+    }
+  }
+}

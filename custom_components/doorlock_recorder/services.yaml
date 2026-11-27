@@ -1,0 +1,6 @@
+sync:
+  name: 立即同步录像
+  description: 手动触发一次门锁云录像同步（下载新录像 + 清理超期）
+dry_run:
+  name: 检查录像事件
+  description: 只列出云端事件，不下载录像（用于排查）

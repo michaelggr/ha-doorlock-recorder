@@ -1,0 +1,14 @@
+{
+  "domain": "doorlock_recorder",
+  "name": "大门锁云录像 (Doorlock Recorder)",
+  "after_dependencies": ["xiaomi_miot"],
+  "codeowners": ["@michaelggr"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/michaelggr/ha-doorlock-recorder",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/michaelggr/ha-doorlock-recorder/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

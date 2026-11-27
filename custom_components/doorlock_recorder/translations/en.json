@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Doorlock Recorder",
+        "description": "Configure Xiaomi smart doorlock cloud recording sync using the signed-in xiaomi_miot credentials. Find the doorlock DID in the xiaomi_miot device attributes or in an event entity ID like event.xiaomi_cn_<DID>_... . Leave event entities empty to rely on interval polling only.",
+        "data": {
+          "lock_did": "Doorlock DID",
+          "lock_model": "Doorlock model",
+          "limit": "Events to check each sync",
+          "retain_days": "Retention days",
+          "interval_minutes": "Sync interval (minutes)",
+          "event_entities": "Event entities for trigger"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This doorlock is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Recorder options",
+        "data": {
+          "limit": "Events to check each sync",
+          "retain_days": "Retention days",
+          "interval_minutes": "Sync interval (minutes)"
+        }
+      }
+    }
+  }
+}
