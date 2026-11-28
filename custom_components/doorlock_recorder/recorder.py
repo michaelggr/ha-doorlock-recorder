@@ -235,7 +235,7 @@ class DoorlockRecorder:
 <title>大门锁事件录像</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:linear-gradient(135deg,#dbeafe,#e0e7ff);
 font-family:system-ui,'Microsoft YaHei',sans-serif;color:#1e293b;padding:24px}}
-.wrap{{max-width:960px;margin:0 auto}}h1{{font-size:24px;margin:0 0 4px}}
+.wrap{{max-width:1600px;margin:0 auto}}h1{{font-size:24px;margin:0 0 4px}}
 .sub{{color:#64748b;font-size:13px;margin-bottom:24px}}
 section{{background:rgba(255,255,255,.55);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.7);
 border-radius:16px;padding:18px 20px;margin-bottom:18px;box-shadow:0 4px 20px rgba(30,58,138,.08)}}
@@ -244,7 +244,7 @@ h2{{font-size:17px;margin:0 0 14px;color:#1e40af}}h2 small{{font-size:12px;color
 .meta{{display:flex;align-items:center;gap:12px;margin-bottom:8px;font-size:14px}}
 .tag{{background:#3b82f6;color:#fff;padding:2px 9px;border-radius:10px;font-size:12px}}
 .size{{color:#64748b;font-size:12px;margin-left:auto}}
-video{{width:100%;max-height:420px;border-radius:10px;background:#000}}
+video{{width:100%;max-height:68vh;border-radius:10px;background:#000}}
 </style></head><body><div class="wrap">
 <h1>大门锁事件录像</h1>
 <div class="sub">共 {total} 个录像 · 最后同步 {last_sync} · 自动同步</div>
